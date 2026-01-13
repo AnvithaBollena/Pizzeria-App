@@ -1,0 +1,158 @@
+.cart-container {
+  display: flex;
+  gap: 30px;
+  padding: 20px;
+  font-family: Arial;
+}
+
+.cart-box{
+  border: 2px solid whitesmoke;
+  padding: 12px;
+  background: white;
+}
+
+.summary-box {
+  border: 2px solid whitesmoke;
+  padding: 12px;
+  background: white;
+  height: fit-content;     
+}
+
+
+.cart-box { flex: 2; }
+.summary-box { flex: 1; }
+
+.cart-row {
+  display: grid;
+  grid-template-columns: 60px 20px 1fr 110px 100px 40px;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 2px solid whitesmoke;
+}
+
+.pizza-img {
+  width: 50px;
+  height: 50px;
+}
+
+
+.veg-dot {
+  width: 16px;
+  height: 16px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+
+  background: transparent;   
+  border: 2px solid green; 
+  box-sizing: border-box;
+}
+
+
+.veg-dot::after {
+  content: '';
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: green; 
+}
+
+
+.veg-dot.nonveg {
+  border-color: red;
+}
+
+.veg-dot.nonveg::after {
+  background-color: red;
+}
+
+
+.qty {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.qty button {
+  width: 28px;
+  height: 28px;
+}
+
+.row-total {
+  text-align: right;
+}
+
+.delete {
+  cursor: pointer;
+  color: red;
+  font-size: 18px;
+}
+
+.subtotal {
+  text-align: right;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 8px 0;
+}
+
+.total {
+  text-align: right;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.pay {
+  background: orange;
+  border: none;
+  padding: 6px 14px;
+}
+
+.clear {
+  background: black;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+}
+
+
+
+.ingredients-toggle {
+  cursor: pointer;
+  user-select: none;
+}
+
+
+.arrow {
+  font-size: 12px;
+  margin-left: 6px;
+  display: inline-block;
+  transition: transform 0.2s ease;
+}
+
+
+.arrow.open {
+  transform: rotate(180deg);
+}
+
+
+.ingredient-list {
+  margin-top: 6px;
+  padding-left: 10px;
+  font-size: 13px;
+  color: darkslategrey;
+}
+
+.no-ing {
+  font-style: italic;
+  color: darkgrey;
+}

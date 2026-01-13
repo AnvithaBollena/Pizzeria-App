@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.pizzeria-container {
+  width: 85%;
+  margin: 0 auto;
+  padding: 40px 0;
+  color: black;
+}
+
+
+section {
+  margin-bottom: 60px;
+}
+
+
+h1, h2 {
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+
+p {
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+
+.our-story {
+  text-align: center;
+  padding: 0 40px;
+}
+
+.our-story p {
+  text-align: left;
+}
+
+
+.ingredients-section {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 0 60px;
+}
+
+.ingredients-image img {
+  width: 350px;
+  border-radius: 4px;
+}
+
+.ingredients-content {
+  flex: 1;
+}
+
+
+.chefs-section {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 0 60px;
+}
+
+.chefs-content {
+  flex: 1;
+}
+
+.chefs-image img {
+  width: 350px;
+  border-radius: 4px;
+}
+
+.delivery-section {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 0 60px;
+}
+
+.delivery-image img {
+  width: 350px;
+}
+
+.delivery-content h2 {
+  font-weight: normal;
+}

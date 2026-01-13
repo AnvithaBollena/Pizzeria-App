@@ -1,0 +1,50 @@
+<div class="order-grid">
+
+  <div class="order-card" *ngFor="let pizza of pizzas">
+
+    <div class="left">
+
+      <div class="title">
+        <h3>{{ pizza.name | titlecase }}</h3>
+        <span
+          class="food-box"
+          [class.veg]="isVeg(pizza)"
+          [class.nonveg]="!isVeg(pizza)">
+          <span class="food-circle"></span>
+        </span>
+      </div>
+
+      <p class="desc">{{ pizza.description }}</p>
+
+      <p>
+        <b>Ingredients :</b>
+        <span *ngFor="let i of pizza.ingredients; let last = last">
+          {{ i.iname }}{{ last ? '' : ', ' }}
+        </span>
+      </p>
+
+      <p>
+        <b>Toppings :</b>
+        <span *ngFor="let t of pizza.topping; let last = last">
+          {{ t.tname }}{{ last ? '' : ', ' }}
+        </span>
+      </p>
+
+      <p class="price">₹{{ pizza.price }}</p>
+
+      <button
+        class="cart-btn"
+        [class.remove]="pizza.added"
+        (click)="toggleCart(pizza)">
+        {{ pizza.added ? 'Remove' : 'Add to Cart' }}
+      </button>
+
+    </div>
+
+    <div class="right">
+      <img [src]="pizza.image">
+    </div>
+
+  </div>
+
+</div>

@@ -1,0 +1,27 @@
+<head> 
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" 
+  rel="stylesheet"> 
+</head>
+<nav class="navbar">
+  <div class="nav-items">
+    <span class="brand">Pizzeria</span>
+    <a routerLink="/pizzeria"><img class="logo" src="/assets/images/pizzeria.jpeg" alt="Pizzeria Logo"></a>
+    <a routerLink="/order">Order Pizza</a>
+    <a routerLink="/build">Build Ur Pizza</a>
+  </div>
+  <button class="cart-btn" routerLink="/cart">
+    <i class="bi bi-cart-fill cart-icon"></i> Shopping Cart
+    <span class="cart-badge" *ngIf="cartCount > 0">
+    {{ cartCount }}
+    </span>
+</button>
+</nav>
+
+<div class="page-content">
+  <router-outlet></router-outlet>
+</div>
+
+
+<footer class="all-footer">
+  <p>Copyrights @ 2017 Pizzeria - All rights reserved</p>
+</footer>

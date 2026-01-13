@@ -1,0 +1,76 @@
+.build-container {
+  width: 420px;
+  margin: auto;
+  font-family: Arial, sans-serif;
+}
+
+.info {
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+
+.ingredients-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.ingredients-table td {
+  border: 1px solid whitesmoke;
+  padding: 6px;
+  vertical-align: middle;
+  font-size: 13px;
+}
+
+.img-col {
+  width: 70px;
+  text-align: center;
+}
+
+.img-col img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+}
+
+.text{
+  color: red;
+}
+.details-col {
+  width: 220px;
+  border-left: none;   
+}
+
+.name {
+  font-weight: normal;
+}
+
+.price {
+  font-size: 12px;
+  color: #444444;
+}
+
+
+.check-col {
+  width: 90px;
+  text-align: center;
+}
+
+.add-text {
+  color: orange;
+  margin-left: 5px;
+}
+
+.total {
+  color: blue;
+  margin-top: 10px;
+}
+
+
+.build-btn {
+  background-color: black;
+  color: orange;
+  border: none;
+  padding: 8px 16px;
+  cursor: pointer;
+}
